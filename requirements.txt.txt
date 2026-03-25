@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+lightgbm
+matplotlib
+reportlab
+python-multipart
